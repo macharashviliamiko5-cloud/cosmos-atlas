@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmos Atlas — პლანეტების ენციკლოპედია</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">COSMOS ATLAS</div>
+    <div class="search-box">
+      <input id="searchInput" type="text" placeholder="მოძებნე: დედამიწა, Earth, Mars, სატურნი..." />
+      <button id="searchBtn" type="button">ძებნა</button>
+      <button id="resetBtn" type="button" class="ghost-btn">ყველა</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="grid-panel">
+      <h2>პლანეტები (8)</h2>
+      <div id="planetGrid" class="planet-grid"></div>
+    </section>
+
+    <aside class="detail-panel" id="detailPanel">
+      <div class="hero-wrap">
+        <img id="pImage" class="hero-img" alt="პლანეტის ფოტო" />
+      </div>
+      <h2 id="pName">აირჩიე პლანეტა</h2>
+      <p id="pSubtitle" class="muted">ან ჩაწერე საძიებო ველში</p>
+      <div id="pStats" class="stats"></div>
+      <p id="pDesc" class="desc"></p>
+      <div id="wikiBox" class="wiki-box"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

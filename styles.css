@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #131b3a, #05070f 70%);
+  color: #eef2ff;
+  min-height: 100vh;
+}
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.brand { font-weight: 800; letter-spacing: 2px; color: #7dd3fc; }
+.search-box { display: flex; flex-wrap: wrap; gap: 8px; }
+input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(10,15,30,0.8);
+  color: #fff;
+  min-width: 240px;
+}
+button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 0;
+  background: #38bdf8;
+  color: #041019;
+  font-weight: 700;
+  cursor: pointer;
+}
+button.ghost-btn {
+  background: rgba(255,255,255,0.12);
+  color: #e2e8f0;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  padding: 24px 28px;
+}
+.planet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 14px;
+}
+.card {
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.card:hover { transform: translateY(-3px); border-color: #7dd3fc; }
+.card-img {
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background: rgba(0,0,0,0.35);
+}
+.detail-panel {
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.hero-wrap { margin-bottom: 14px; }
+.hero-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+.stat { padding: 10px; border-radius: 12px; background: rgba(0,0,0,0.25); }
+.muted { color: #94a3b8; font-size: 13px; }
+.wiki-box {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 14px;
+  line-height: 1.5;
+}
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
